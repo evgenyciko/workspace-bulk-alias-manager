@@ -1,0 +1,16 @@
+{
+  "name": "workspace-bulk-alias-manager",
+  "version": "1.0.0",
+  "description": "Add or remove Google Workspace email aliases in bulk from a CSV file using the Admin SDK.",
+  "main": "index.js",
+  "scripts": {
+    "dry-run": "node index.js aliases.sample.csv",
+    "apply": "node index.js aliases.sample.csv --apply"
+  },
+  "keywords": ["google-workspace", "admin-sdk", "aliases", "bulk", "automation"],
+  "author": "Dion Koten",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  }
+}
