@@ -1,0 +1,6 @@
+user,alias,action
+anna@example.com,sales@example.com,add
+anna@example.com,hello@example.com,add
+budi@example.com,support@example.com,add
+carla@example.com,old-team@example.com,remove
+not-an-email,info@example.com,add
